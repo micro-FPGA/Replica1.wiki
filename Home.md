@@ -2,4 +2,4 @@ Getting Replica-1 working on a new board is simple.
 
 With default settings a 6809 monitor will appear on the console.
 
-To change to BASIC need to change ROM to BASIC65 and CPU to 6502. Then WOZMON starts with \ prompt, there need to enter E000R, then Basic starts.
+To change to Basic you need to change ROM to BASIC65 and CPU to 6502. Then WOZMON starts with \ prompt, and then to enter E000R, then Basic starts.
